@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RealEstateSystem.Application/RealEstateSystem.Application.csproj" />
+    <Project Path="src/RealEstateSystem.Core/RealEstateSystem.Core.csproj" />
+    <Project Path="src/RealEstateSystem.Infrastructure/RealEstateSystem.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Web/">
+    <Project Path="src/Web/RealEstateSystem.Web/RealEstateSystem.Web.csproj" />
+  </Folder>
+</Solution>

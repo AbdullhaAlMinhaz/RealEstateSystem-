@@ -1,0 +1,26 @@
+﻿using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace RealEstateSystem.Application;
+
+public static class ServiceCollectionExtensions
+{
+    public static void AddApplicationServices(this IServiceCollection services, IConfiguration configuration)
+    {
+        //services.AddScoped<IAuthService, AuthService>();
+        //services.AddScoped<IMemberRepository, MemberRepository>();
+        //services.AddScoped<IExcelUploadService, ExcelUploadService>();
+        //services.AddScoped(typeof(IAppLogger<>), typeof(AppLogger<>));
+        //services.AddTransient(typeof(IBaseService<>), typeof(BaseService<>));
+        //services.AddSingleton<IFileService, FileService>();
+        //services.AddSingleton(typeof(IConverter), new SynchronizedConverter(new PdfTools()));
+        //// Register your PDF service
+        //services.AddScoped<IPdfService, PdfService>();
+        //// Register Razor view renderer
+        //services.AddScoped<IRazorViewToStringRenderer, RazorViewToStringRenderer>();
+        //services.AddAutoMapper(x => {
+        //    x.AddMaps(typeof(IApplication).Assembly);
+
+        //});
+    }
+}
