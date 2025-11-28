@@ -13,10 +13,6 @@ public class Member : AuditableEntity
     public string Gender { get; set; } = string.Empty;
     public string NID { get; set; } = string.Empty;
     public string Picture { get; set; } = string.Empty; 
-
-    public string Password { get; set; } = string.Empty;
-
-
     //public bool IsVerified { get; set; }
     //public bool IsActive { get; set; } = true;
 

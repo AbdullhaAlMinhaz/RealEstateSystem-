@@ -7,7 +7,6 @@ namespace RealEstateSystem.Core.Entities
 {
     public class PropertyImage : AuditableEntity
     {
-        // public int Id;
         public long PropertyId { get; set; }
         public Property Property { get; set; }
         public string ImageUrl { get; set; } = string.Empty;

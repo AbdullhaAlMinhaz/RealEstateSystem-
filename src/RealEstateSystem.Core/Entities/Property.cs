@@ -5,7 +5,6 @@ namespace RealEstateSystem.Core.Entities;
 
 public class Property : AuditableEntity
 {
-    //public int Id; 
     public string Title { get; set; } = string.Empty;
     public string Description { get; set; } = string.Empty;
     public string PropertyType { get; set; } = string.Empty;
